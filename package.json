@@ -1,0 +1,29 @@
+{
+  "name": "swynex-backend-api-and-database",
+  "version": "1.0.0",
+  "description": "Task 2: Backend API and Database persistence layer with comprehensive resource validation for SWYNEX Technologies Internship",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/database/seed.js",
+    "test": "node test/api.test.js"
+  },
+  "keywords": [
+    "swynex",
+    "internship",
+    "backend",
+    "rest-api",
+    "sqlite",
+    "database",
+    "validation",
+    "express"
+  ],
+  "author": "Sujinitha (SWYNEX Intern)",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

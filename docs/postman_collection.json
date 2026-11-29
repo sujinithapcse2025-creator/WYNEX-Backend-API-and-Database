@@ -1,0 +1,47 @@
+{
+  "info": {
+    "name": "TaskPulse API - SWYNEX Task 2",
+    "description": "Collection for testing TaskPulse Backend API and Validation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Healthcheck",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/health"
+      }
+    },
+    {
+      "name": "Get All Tasks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/v1/tasks"
+      }
+    },
+    {
+      "name": "Create Task (Valid)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/v1/tasks",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Implement authentication tokens\",\n  \"priority\": \"HIGH\",\n  \"status\": \"BACKLOG\",\n  \"dueDate\": \"2026-12-20\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Task (Validation Error Test)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/v1/tasks",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"priority\": \"INVALID_PRIORITY\"\n}"
+        }
+      }
+    }
+  ]
+}
